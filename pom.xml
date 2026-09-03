@@ -106,7 +106,7 @@ Integrates with Spring Data, Spring Data REST and Apache Solr</description>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-compiler-plugin</artifactId>
-				<version>3.15.0</version>
+				<version>3.16.0</version>
 				<configuration>
 					<!-- Compile the examples at release 25 (JDK 25 LTS). Spring Content 4.0.0-SNAPSHOT is
 					     published as Java 21 bytecode (class file v65), which the JDK 25 compiler links
